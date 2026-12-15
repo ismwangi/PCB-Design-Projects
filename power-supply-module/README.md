@@ -23,13 +23,7 @@ A through-hole linear power supply board built around an **LM7805** regulator. I
 
 ## Known issues
 
-I found these while reviewing the files. Fix them before ordering a board.
 
-1. **Board outline.** KiCad's 3D viewer warns that the board outline is missing or malformed. The Edge.Cuts layer needs a single closed outline for the board to be manufacturable.
-2. **LM7805 footprint.** The part uses a 2-pad TO-218 footprint (`TO-218-2_Vertical`), but the LM7805 has three pins. A `TO-220-3_Vertical` footprint is the usual match for the TO-220 package.
-3. **Component values.** The resistor and capacitors show generic values (`R`, `C_Polarized`) in the layout. Set real values in the schematic, for example from the 7805 datasheet's recommended input and output capacitors.
-4. **Input voltage.** A 7805 needs its input a few volts above 5 V, and the bridge costs about 1.4 V. Document the intended AC or DC input range once decided.
-5. **Heat.** A linear regulator dissipates (Vin - 5 V) x current as heat. The 7805 will need a heatsink at higher loads.
 
 ## Status
 
@@ -44,8 +38,13 @@ I found these while reviewing the files. Fix them before ordering a board.
 - [ ] Tested
 
 ## Lessons and next revision
+I found these while reviewing the files.
 
-<!-- TODO(Isaac): fill in what you learned and what you'd change -->
+1. **Board outline.** KiCad's 3D viewer warns that the board outline is missing or malformed. The Edge.Cuts layer needs a single closed outline for the board to be manufacturable.
+2. **LM7805 footprint.** The part uses a 2-pad TO-218 footprint (`TO-218-2_Vertical`), but the LM7805 has three pins. A `TO-220-3_Vertical` footprint is the usual match for the TO-220 package.
+3. **Component values.** The resistor and capacitors show generic values (`R`, `C_Polarized`) in the layout.  Real values needed in the schematic, for example from the 7805 datasheet's recommended input and output capacitors.
+4. **Input voltage.** A 7805 needs its input a few volts above 5 V, and the bridge costs about 1.4 V. Document the intended AC or DC input range once decided.
+5. **Heat.** A linear regulator dissipates (Vin - 5 V) x current as heat. The 7805 needs a heatsink at higher loads.
 
 ## Files
 
