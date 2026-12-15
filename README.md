@@ -1,8 +1,8 @@
 # PCB Design Projects
 
-KiCad PCB designs by **Isaac Mwangi** (Mechatronic Engineering, Dedan Kimathi University of Technology). I built these boards to learn KiCad end to end: schematic capture, footprint selection, 2-layer routing and 3D review.
+I built these boards to learn KiCad end to end: schematic capture, footprint selection, 2-layer routing and 3D review.
 
-Each board has its own folder with the KiCad project files, a 3D render, and a README covering what the board does, the parts I chose, its current status and what I'd change.
+Each board has its own folder with the KiCad project files, a 3D render, and a README covering what the board does, the parts I chose, its current status.
 
 ## Boards
 
