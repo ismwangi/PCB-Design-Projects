@@ -20,7 +20,7 @@ Each board has its own folder with the KiCad project files, a 3D render, and a R
 
 ## Opening the projects
 
-The files were saved with **KiCad 7**. Open the `.kicad_pro` file in each board's folder. Newer KiCad versions will offer to upgrade the files on open, so work on a copy if you want to keep the originals.
+The files were saved with **KiCad 7**. Open the `.kicad_pro` file in each board's folder.
 
 ## Repository layout
 
@@ -35,7 +35,7 @@ The files were saved with **KiCad 7**. Open the `.kicad_pro` file in each board'
 
 ## What's not here yet
 
-Manufacturing outputs (Gerbers, drill files, BOM and schematic PDFs) have not been generated for these boards, and none has been fabricated or tested. Each board's README says so in its status section.
+Manufacturing outputs (Gerbers, drill files, BOM and schematic PDFs) have not been generated for these boards, and none has been fabricated or tested.
 
 ## License
 
