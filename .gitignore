@@ -1,0 +1,18 @@
+# KiCad backups and autosaves
+*-backups/
+_autosave-*
+*.bak
+*.lck
+*-bak
+*.kicad_prl
+fp-info-cache
+
+# KiCad generated files you may not want to commit
+*.kicad_sch-bak
+*.kicad_pcb-bak
+~*.lck
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
